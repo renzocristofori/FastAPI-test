@@ -52,7 +52,7 @@ async def delete_user(id : str):
 
 #Por Query
 @router.get("/")
-async def userquery(id: int):
+async def userquery(id: str):
     #users = filter(lambda user: user.id == id, fakedb_users)
     try:
         return #list(users)[0]
